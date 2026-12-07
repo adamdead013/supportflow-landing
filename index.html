@@ -21,12 +21,34 @@ body:before{content:"";position:absolute;inset:0 0 auto;height:760px;pointer-eve
 .cta{margin:15px auto 85px;padding:42px;border:1px solid #51466f;border-radius:16px;background:radial-gradient(ellipse at 85% 15%,#8d72e52b,transparent 45%),linear-gradient(120deg,#1a1a2b,#151923);display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{font:700 clamp(24px,3vw,34px)/1.2 Manrope;letter-spacing:-1px;margin:12px 0 8px}.cta p{font-size:12px;color:#9ca3b2;margin:0}.footer{border-top:1px solid #ffffff12;padding:25px 0 35px;display:flex;align-items:center;justify-content:space-between;gap:20px;color:#7f8797;font-size:11px}.footer .brand{font-size:16px;color:#e7e5ef}
 @media(max-width:900px){.hero{grid-template-columns:1fr;gap:45px;padding-top:75px}.hero-copy{max-width:700px}.product-frame{max-width:720px;width:100%;margin:auto}.workflow-inner{gap:35px}.trust{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){.wrap{width:min(100% - 34px,1160px);min-width:0}.hero-copy,.product-frame,.mock-app,.mock-main,.mock-list{min-width:0;max-width:100%}.nav{height:68px}.nav-right{gap:12px;font-size:11px}.nav-right>a:not(.nav-cta){display:none}.hero{padding:64px 0 55px;gap:38px}.hero h1{font-size:clamp(36px,11vw,47px);letter-spacing:-2.4px;overflow-wrap:normal}.hero-copy>p{font-size:14px}.hero-notes{flex-direction:column;gap:9px}.product-frame{padding:9px;width:100%;overflow:visible}.mock-app{grid-template-columns:minmax(0,1fr);width:100%;overflow:hidden}.mock-side{display:none}.mock-main{padding:14px 11px;min-width:0}.mock-row{min-width:0}.mock-row>div{min-width:0}.mock-stats{gap:5px}.mock-stat{padding:8px}.mock-stat b{font-size:17px}.mock-row b{font-size:7px}.mock-tag{font-size:6px}.float-note{right:5px;bottom:-22px;max-width:calc(100% - 10px);min-width:0}.float-note>span:last-child{min-width:0}.float-note b,.float-note small{overflow-wrap:anywhere}.trust{gap:15px;padding:18px 0}.trust-item{padding-left:12px}.trust-item b{font-size:10px}.trust-item span{font-size:9px}.section{padding:72px 0}.section h2{font-size:clamp(29px,8.5vw,33px)}.feature-grid,.details{grid-template-columns:1fr}.feature{min-height:0;padding:20px}.workflow{padding:58px 0}.workflow-inner{grid-template-columns:1fr;gap:30px}.cta{margin:0 auto 55px;padding:25px;align-items:flex-start;flex-direction:column}.cta .btn{width:100%}.footer{align-items:flex-start;flex-direction:column;gap:10px}}
+ 
+.tech-mode-toggle{border:1px solid #667b85;border-radius:8px;padding:9px 12px;background:#14222a;color:#bfe6df;font:600 12px "DM Sans",sans-serif;white-space:nowrap;cursor:pointer}
+.tech-mode-toggle:hover{background:#1b3038;color:#fff}
+.technical-overview{padding:76px 0 95px}
+.technical-overview[hidden]{display:none}
+.technical-overview h1{max-width:850px;margin:18px 0;font:800 clamp(34px,5vw,58px)/1.08 Manrope,sans-serif;letter-spacing:-2px}
+.technical-lead{max-width:720px;color:#a9b7bd;font-size:15px;line-height:1.8;margin:0 0 34px}
+.technical-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.technical-grid article{padding:23px;border:1px solid #30424a;border-radius:12px;background:linear-gradient(145deg,#14212a,#101820)}
+.technical-grid article>span{color:#80d9bb;font-size:10px;font-weight:700;letter-spacing:1.3px}
+.technical-grid h2{font:700 18px Manrope,sans-serif;margin:12px 0}
+.technical-grid ul{padding-left:18px;margin:0;color:#aebbc1;font-size:12px;line-height:1.9}
+.technical-note{margin:18px 0 25px;padding:17px 19px;border-left:3px solid #80d9bb;background:#142129}
+.technical-note strong{font-size:12px;color:#c9f1e7}.technical-note p{margin:5px 0 0;color:#a8b8bf;font-size:11px;line-height:1.7}
+body.technical-mode{--bg:#080f14;--surface:#101b22;--surface2:#14232a;--line:#29414a;--text:#e7f2f2;--muted:#9fb3b8;--soft:#789198;background:#080f14;color:#e7f2f2}
+body.technical-mode:before{background:radial-gradient(ellipse at 72% 5%,#1b786b24,transparent 43%),radial-gradient(ellipse at 5% 30%,#245e7a22,transparent 35%)}
+body.technical-mode .hero,body.technical-mode .trust,body.technical-mode #features,body.technical-mode #workflow,body.technical-mode #about,body.technical-mode .cta{display:none}
+body.technical-mode .technical-overview{display:block}
+body.technical-mode .nav{border-color:#25404a}
+body.technical-mode .tech-mode-toggle{background:#80d9bb;color:#071511;border-color:#80d9bb}
+@media(max-width:900px){.tech-mode-toggle{padding:8px 9px;font-size:10px}}
+@media(max-width:620px){.tech-mode-toggle{font-size:9px;padding:8px 9px}.technical-overview{padding:54px 0 70px}.technical-overview h1{font-size:36px;letter-spacing:-1.2px}.technical-lead{font-size:13px}.technical-grid{grid-template-columns:1fr}.technical-grid article{padding:19px}}
 </style>
 </head>
 <body>
 <header class="wrap nav">
 <a class="brand" href="#"><span class="brand-mark">✳</span><span class="brand-name">support<span>flow</span></span></a>
-<nav class="nav-right"><a href="#features">Возможности</a><a href="#workflow">Как это работает</a><a href="#about">О продукте</a><a class="nav-cta" href="https://supportflow-black.vercel.app" target="_blank" rel="noreferrer">Открыть приложение ↗</a></nav>
+<nav class="nav-right"><a href="#features">Возможности</a><a href="#workflow">Как это работает</a><a href="#about">О продукте</a><button class="tech-mode-toggle" id="tech-mode-toggle" type="button" aria-pressed="false">Технический режим</button><a class="nav-cta" href="https://supportflow-black.vercel.app" target="_blank" rel="noreferrer">Открыть приложение ↗</a></nav>
 </header>
 <main>
 <section class="wrap hero">
@@ -45,6 +67,34 @@ body:before{content:"";position:absolute;inset:0 0 auto;height:760px;pointer-eve
 <section class="workflow" id="workflow"><div class="wrap workflow-inner"><div class="workflow-copy"><div class="eyebrow">Понятный процесс</div><h2 class="section" style="padding:12px 0 0;margin:0">От первого сообщения до <span style="color:var(--violet)">решения.</span></h2><p>SupportFlow помогает не терять нить разговора. Команда видит, что происходит с обращением и какой шаг нужен дальше.</p><a class="btn secondary" style="margin-top:14px" href="https://supportflow-black.vercel.app" target="_blank" rel="noreferrer">Посмотреть приложение ↗</a></div><div class="steps"><div class="step"><span class="step-num">01</span><div><h3>Зафиксируйте обращение</h3><p>Создайте тикет и сохраните суть запроса, чтобы он не затерялся в переписке.</p></div><span class="step-icon">▤</span></div><div class="step"><span class="step-num">02</span><div><h3>Определите приоритет и ответственного</h3><p>Покажите команде, что требует внимания и кто ведёт задачу.</p></div><span class="step-icon">♧</span></div><div class="step"><span class="step-num">03</span><div><h3>Доведите до результата</h3><p>Обновляйте статус и сохраняйте контекст, пока вопрос клиента не будет решён.</p></div><span class="step-icon">✓</span></div></div></div></section>
 <section class="wrap section" id="about"><div class="section-head"><div class="eyebrow">Зачем SupportFlow</div><h2>Меньше хаоса.<br><span style="color:var(--violet)">Больше внимания клиенту.</span></h2><p>Когда рабочий процесс прозрачен, команде проще сосредоточиться на содержании ответа, а не на поиске информации.</p></div><div class="details"><article class="detail"><div class="detail-label">ДЛЯ СПЕЦИАЛИСТА</div><h3>Понимать, что делать дальше</h3><p>Не нужно держать всё в голове: статус, приоритет и история обращения помогают быстро вернуться к задаче.</p></article><article class="detail"><div class="detail-label">ДЛЯ РУКОВОДИТЕЛЯ</div><h3>Видеть работу целиком</h3><p>Обзор обращений и активности команды даёт общее представление о текущей нагрузке и движении задач.</p></article></div></section>
 <section class="wrap cta"><div><div class="eyebrow">Начните с одного рабочего пространства</div><h2>Пусть ни одно обращение<br>не останется без внимания.</h2><p>Откройте SupportFlow и организуйте работу команды в одном месте.</p></div><a class="btn" href="https://supportflow-black.vercel.app" target="_blank" rel="noreferrer">Открыть SupportFlow ↗</a></section>
-</main>
+<section class="wrap technical-overview" id="technical-overview" hidden>
+  <div class="eyebrow">ENGINEERING OVERVIEW · SUPPORTFLOW</div>
+  <h1>Техническая архитектура и реализованные функции</h1>
+  <p class="technical-lead">Фактический обзор текущей реализации приложения: пользовательские сценарии, данные, синхронизация и интерфейс.</p>
+  <div class="technical-grid">
+    <article><span>01 / TICKETS</span><h2>Управление обращениями</h2><ul><li>Создание, просмотр, изменение и удаление тикетов</li><li>Статусы: Open, In progress, Waiting, Resolved</li><li>Приоритеты и категории обращений</li><li>Назначение ответственного и фильтрация очереди</li><li>Переписка и внутренние заметки</li></ul></article>
+    <article><span>02 / CUSTOMERS</span><h2>Клиентская база</h2><ul><li>Карточки клиентов, контакты, компания и тариф</li><li>Связанные обращения и история взаимодействия</li><li>Поиск, создание, редактирование и удаление</li><li>Перетаскивание карточек для изменения порядка</li><li>На мобильных: удержание карточки и перенос в верхнюю зону для создания тикета с выбранным клиентом</li></ul></article>
+    <article><span>03 / TEAM</span><h2>Команда и доступы</h2><ul><li>Приглашения участников по электронной почте</li><li>Роли администратора и специалиста поддержки</li><li>Изменение роли и управление участниками</li><li>Сводные показатели нагрузки и решённых обращений</li></ul></article>
+    <article><span>04 / ANALYTICS</span><h2>Аналитика и данные</h2><ul><li>Динамика обращений за последние 7 дней</li><li>Распределение по приоритетам и категориям</li><li>Импорт и экспорт обращений в CSV</li><li>Обновление данных через Supabase Realtime</li></ul></article>
+    <article><span>05 / PLATFORM</span><h2>Рабочее пространство</h2><ul><li>Регистрация, вход и восстановление доступа</li><li>Создание организации и первичная настройка</li><li>Профиль, параметры организации и уведомлений</li><li>Адаптивная навигация и мобильная компоновка</li></ul></article>
+    <article><span>06 / STACK</span><h2>Технологический стек</h2><ul><li>Next.js 16 · React 19 · TypeScript</li><li>Supabase Auth и PostgreSQL</li><li>Supabase Realtime для синхронизации</li><li>Recharts для графиков</li><li>Vercel для хостинга приложения</li></ul></article>
+  </div>
+  <div class="technical-note"><strong>Примечание</strong><p>Перечислены функции, присутствующие в текущем коде проекта. Внешние интеграции, автоматические SLA, платежи и AI-функции не заявляются как реализованные.</p></div>
+  <a class="btn" href="https://github.com/adamdead013/supportflow" target="_blank" rel="noreferrer">Открыть исходный код ↗</a>
+</section></main>
 <footer class="wrap footer"><a class="brand" href="#"><span class="brand-mark">✳</span><span class="brand-name">support<span>flow</span></span></a><span>Рабочее пространство для клиентской поддержки</span><span>Проект для портфолио</span><a href="https://t.me/kirhhhhi" target="_blank" rel="noreferrer">@kirhhhhi</a><span>© 2026 SupportFlow</span></footer>
-</body></html>
+<script>
+(() => {
+  const toggle = document.getElementById("tech-mode-toggle");
+  const panel = document.getElementById("technical-overview");
+  if (!toggle || !panel) return;
+  toggle.addEventListener("click", () => {
+    const enabled = document.body.classList.toggle("technical-mode");
+    panel.hidden = !enabled;
+    toggle.setAttribute("aria-pressed", String(enabled));
+    toggle.textContent = enabled ? "Вернуться к лендингу" : "Технический режим";
+    document.title = enabled ? "SupportFlow — технический обзор" : "SupportFlow — поддержка без хаоса";
+    if (enabled) window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+})();
+</script></body></html>
