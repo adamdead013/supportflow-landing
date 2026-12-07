@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0b0d14">
 <meta name="description" content="SupportFlow — рабочее пространство для клиентской поддержки. Управляйте обращениями, клиентами и командной работой в одном месте.">
-<title>SupportFlow — поддержка без хаоса</title>
+<title>SupportFlow</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -43,6 +43,39 @@ body.technical-mode .nav{border-color:#25404a}
 body.technical-mode .tech-mode-toggle{background:#80d9bb;color:#071511;border-color:#80d9bb}
 @media(max-width:900px){.tech-mode-toggle{padding:8px 9px;font-size:10px}}
 @media(max-width:620px){.tech-mode-toggle{font-size:9px;padding:8px 9px}.technical-overview{padding:54px 0 70px}.technical-overview h1{font-size:36px;letter-spacing:-1.2px}.technical-lead{font-size:13px}.technical-grid{grid-template-columns:1fr}.technical-grid article{padding:19px}}
+
+
+/* High-contrast monochrome technical documentation mode. */
+body.technical-mode{
+  color-scheme:dark;
+  --bg:#050505;
+  --surface:#101010;
+  --surface2:#171717;
+  --line:#414141;
+  --text:#fff;
+  --muted:#c2c2c2;
+  --soft:#929292;
+  background:#050505!important;
+  color:#fff!important;
+}
+body.technical-mode:before{background:none!important;opacity:0!important}
+body.technical-mode .nav{justify-content:flex-end;border-color:#303030}
+body.technical-mode .brand{display:none!important}
+body.technical-mode .nav-right{width:100%;justify-content:flex-end}
+body.technical-mode .nav-right>a{display:none!important}
+body.technical-mode .tech-mode-toggle{background:#fff!important;color:#050505!important;border:1px solid #fff!important}
+body.technical-mode .tech-mode-toggle:hover{background:#d8d8d8!important;color:#000!important}
+body.technical-mode .technical-overview{color:#fff}
+body.technical-mode .technical-overview .eyebrow,
+body.technical-mode .technical-grid article>span,
+body.technical-mode .technical-note strong{color:#fff!important}
+body.technical-mode .technical-lead,
+body.technical-mode .technical-grid ul,
+body.technical-mode .technical-note p{color:#c4c4c4!important}
+body.technical-mode .technical-grid article{background:#111!important;border:1px solid #444!important;box-shadow:none!important}
+body.technical-mode .technical-note{background:#111!important;border-left:3px solid #fff!important}
+body.technical-mode .technical-overview .btn{background:#fff!important;color:#050505!important;border:1px solid #fff!important}
+body.technical-mode .footer{display:none!important}
 </style>
 </head>
 <body>
@@ -93,7 +126,7 @@ body.technical-mode .tech-mode-toggle{background:#80d9bb;color:#071511;border-co
     panel.hidden = !enabled;
     toggle.setAttribute("aria-pressed", String(enabled));
     toggle.textContent = enabled ? "Вернуться к лендингу" : "Технический режим";
-    document.title = enabled ? "SupportFlow — технический обзор" : "SupportFlow — поддержка без хаоса";
+    document.title = "SupportFlow";
     if (enabled) window.scrollTo({ top: 0, behavior: "smooth" });
   });
 })();
